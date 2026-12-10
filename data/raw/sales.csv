@@ -1,0 +1,9 @@
+sale_id,sale_date,product,quantity,unit_price,customer_id
+1,2026-10-01,Laptop,2,85000,C001
+2,2026-10-02,Mouse,5,2500,C002
+3,2026-10-03,Keybord.3,4500,C001
+4,2026-10-04,Monitor,1,42000,Coo3
+5,2026-10-05,Headphones,4,6500,C004
+6,2026-10-06,Laptop,1,85000,C001
+7,2026-10-07,Mouse,10,2500,C002
+8,2026-10-08,Monitor,2,42000,C006
